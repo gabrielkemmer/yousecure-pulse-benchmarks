@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research or the You Secure Pulse architecture, please cite it as below."
+title: "You Secure Pulse: Mitigating Noisy-Neighbor Tail-Latency Amplification on Production Linux 6.8 KVM Hosts Without Static Over-Provisioning"
+authors:
+  - family-names: "Kemmer"
+    given-names: "Gabriel"
+    orcid: "https://orcid.org/0009-0005-1701-2985"
+    affiliation: "Host You Secure Cloud Engineering, Sao Paulo, Brazil"
+    email: "gabrielkemmer@gmail.com"
+date-released: "2026-12-29"
+version: "1.1.0"
+keywords:
+  - "You Secure Pulse"
+  - "Tail Latency"
+  - "Noisy Neighbor"
+  - "KVM"
+  - "cgroups v2"
+  - "Pressure Stall Information"
+  - "eBPF"
+  - "Hysteresis Control"
+  - "NVMe I/O Isolation"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25753675"

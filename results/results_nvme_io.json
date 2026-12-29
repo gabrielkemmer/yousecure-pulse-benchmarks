@@ -1,0 +1,35 @@
+{
+  "io_baseline": {
+    "mode": "io_baseline",
+    "commits": 200,
+    "mean_ms": 1.734,
+    "p50_ms": 1.733,
+    "p95_ms": 2.1,
+    "p99_ms": 2.384,
+    "max_ms": 3.072,
+    "victim_io_stall_ms": 38.73,
+    "controller_transitions": 0
+  },
+  "io_noisy_unprotected": {
+    "mode": "io_noisy_unprotected",
+    "commits": 200,
+    "mean_ms": 8.685,
+    "p50_ms": 6.312,
+    "p95_ms": 15.578,
+    "p99_ms": 17.117,
+    "max_ms": 19.256,
+    "victim_io_stall_ms": 117.63,
+    "controller_transitions": 0
+  },
+  "io_noisy_pulse": {
+    "mode": "io_noisy_pulse",
+    "commits": 200,
+    "mean_ms": 1.899,
+    "p50_ms": 1.837,
+    "p95_ms": 2.301,
+    "p99_ms": 2.505,
+    "max_ms": 4.167,
+    "victim_io_stall_ms": 65.43,
+    "controller_transitions": 1
+  }
+}

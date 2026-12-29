@@ -1,0 +1,52 @@
+{
+  "ebpf_radar_loaded": true,
+  "policy": "Top-1 Escalating (Option A)",
+  "tenants": {
+    "ys_victim.slice": {
+      "cgroup_id": 302893,
+      "ebpf_cpu_ms": 442.6,
+      "ebpf_io_kb": 0.0
+    },
+    "ys_innocent.slice": {
+      "cgroup_id": 303944,
+      "ebpf_cpu_ms": 72.8,
+      "ebpf_io_kb": 0.0,
+      "collateral_throttled": false
+    },
+    "ys_noisy.slice": {
+      "cgroup_id": 302946,
+      "ebpf_cpu_ms": 3062.61,
+      "ebpf_io_kb": 54272.0,
+      "ebpf_io_lat_ms": 47.16,
+      "correctly_identified_top1": true
+    }
+  },
+  "victim_latency_3tenant": {
+    "requests": 600,
+    "p50_ms": 1.122,
+    "p95_ms": 2.438,
+    "p99_ms": 3.172,
+    "max_ms": 4.681
+  },
+  "work_conserving_recovery": {
+    "release_latency_after_victim_idle_ms": 415.3,
+    "noisy_mean_ops_while_throttled": 16000,
+    "noisy_mean_ops_after_recovery": 156400,
+    "throughput_recovery_factor_x": 9.78
+  },
+  "attribution_events": [
+    {
+      "t": 2511217.626827055,
+      "action": "throttle_top1",
+      "culprit": "ys_noisy.slice",
+      "culprit_cgroup_id": 302946,
+      "culprit_cpu_ms_window": 87.44,
+      "victim_stall_pct": 22.24
+    },
+    {
+      "t": 2511218.808152685,
+      "action": "release_work_conserving",
+      "tenant": "ys_noisy.slice"
+    }
+  ]
+}
